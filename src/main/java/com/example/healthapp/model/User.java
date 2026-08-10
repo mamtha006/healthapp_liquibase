@@ -14,16 +14,16 @@ public class User {
 
     private String email;
 
-//    private String phone;
+    private String phone;
 
     public User() {
     }
 
-    public User(Integer id, String name, String email) {
+    public User(Integer id, String name, String email, String phone) {
         this.id = id;
         this.name = name;
         this.email = email;
-//        this.phone = phone;
+        this.phone = phone;
     }
 
     public User(String name, String email) {
@@ -55,11 +55,11 @@ public class User {
         this.email = email;
     }
 
-//    public String getPhone() {
-//        return phone;
-//    }
-//
-//    public void setPhone(String phone) {
-//        this.phone = phone;
-//    }
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
 }
